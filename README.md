@@ -15,7 +15,6 @@ I build reliable scrapers, anti-bot bypasses, Telegram bots, and automated B2B d
 #### Featured Projects
 - **[indeed_pars](https://github.com/k-i-t-m-e/indeed_pars)** — End-to-end B2B lead generation & AI qualification pipeline (Indeed US/CA/UK + ScraperAPI + Gemini SDK + Pydantic + automated icebreakers).
 - **[reddit_parser](https://github.com/k-i-t-m-e/reddit_parser)** — Modular SOLID-based scraper (Playwright, BS4, Pydantic) with real-time keyword filtering and Telegram notifications.
-- **[tg_gazety](https://github.com/k-i-t-m-e/tg_gazety)** — Automated content aggregation and delivery Telegram bot.
 - **[telc_pars](https://github.com/k-i-t-m-e/telc_pars)** — Hybrid web scraper & Telegram bot monitoring exam centers, dates, and pricing (Playwright, BS4, PostgreSQL, Redis).
 
 ---
