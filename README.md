@@ -28,7 +28,8 @@ I build reliable scrapers, anti-bot bypasses, Telegram bots, and automated B2B d
 #### Available for Freelance & Custom Scripts
 Need a scraper, bot, or automation pipeline? Send me the target site or task details — I reply fast.
 
-[![Telegram](https://img.shields.io/badge/Telegram-Contact%20Me-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_TG_USERNAME)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact%20Me-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kitme1)
+[![Email](https://img.shields.io/badge/Email-Message%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kitme_dev@protom.me)
 <!--
 **k-i-t-m-e/k-i-t-m-e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
